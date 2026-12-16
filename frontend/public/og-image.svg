@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="50%" stop-color="#18181B" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <radialGradient id="og-glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="og-indigo-top" x1="8" y1="8" x2="56" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="og-indigo-mid" x1="8" y1="26" x2="56" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <linearGradient id="og-indigo-bot" x1="10" y1="40" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#og-bg)" />
+  <rect width="1200" height="630" fill="url(#og-glow)" />
+
+  <rect x="64" y="64" width="1072" height="502" rx="36" fill="#18181B" fill-opacity="0.65" stroke="#6366F1" stroke-opacity="0.25" stroke-width="2" />
+
+  <g transform="translate(130, 175) scale(1.9)">
+    <path d="M10 44L29.8 53.9C31.18 54.59 32.82 54.59 34.2 53.9L54 44" stroke="url(#og-indigo-bot)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M10 33L29.8 42.9C31.18 43.59 32.82 43.59 34.2 42.9L54 33" stroke="url(#og-indigo-mid)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M29.75 9.6L9.85 19.55C8.15 20.4 8.15 22.8 9.85 23.65L29.75 33.6C31.17 34.31 32.83 34.31 34.25 33.6L54.15 23.65C55.85 22.8 55.85 20.4 54.15 19.55L34.25 9.6C32.83 8.89 31.17 8.89 29.75 9.6Z" fill="url(#og-indigo-top)" />
+    <path d="M26 21.8L30.2 26L38.5 17.7" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <text x="275" y="255" fill="#FAFAFA" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-0.03em">
+    Realm<tspan fill="#818CF8">Flow</tspan>
+  </text>
+
+  <text x="134" y="365" fill="#FAFAFA" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.02em">
+    Plan projects, track tasks, and ship work on time.
+  </text>
+
+  <text x="134" y="425" fill="#A1A1AA" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400">
+    Modern multi-workspace project &amp; task management engine.
+  </text>
+</svg>
